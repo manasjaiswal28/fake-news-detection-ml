@@ -47,6 +47,22 @@ fake-news-detection-ml/
 
 ---
 
+## 📥 Dataset Source
+
+The dataset used in this project is publicly available on Kaggle:
+
+Fake and Real News Dataset:  
+https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset
+
+Download the following files from the dataset:
+
+- Fake.csv  
+- True.csv  
+
+Upload these files to the same directory as the notebook before running the project.
+
+---
+
 ## ⚙️ How to Run the Project
 
 ### Step 1: Install Requirements
