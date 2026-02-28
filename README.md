@@ -12,6 +12,14 @@ This project demonstrates a complete end-to-end machine learning pipeline, from 
 
 ---
 
+## ▶️ Open in Google Colab
+
+You can open and run this project directly in Google Colab:
+
+https://colab.research.google.com/drive/1lCqR_NE0IQwWUYcZpAqQ4Wpz2_bnTsjZ?usp=sharing
+
+---
+
 ## 🎯 Objectives
 
 - Understand and preprocess textual news data  
